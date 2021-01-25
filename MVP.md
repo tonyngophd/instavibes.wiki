@@ -1,8 +1,8 @@
 # MVP Checklist Format
 
-The application will be hosted live on heroku
-
 ## 1. Hosting on Heroku
+
+The application will be hosted live on heroku
 
 ## 2. New account creation, login
 
