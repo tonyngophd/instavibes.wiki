@@ -5,4 +5,4 @@
 
 [Database Schema](https://drawsql.app/app-academy-12/diagrams/instavibes)
 
-[List of MVPs]
+[List of MVPs](https://github.com/suasllc/instavibes/wiki/MVP)
