@@ -1,1 +1,1 @@
-![](https://drawsql.app/app-academy-12/diagrams/instavibes#)
+[asdsa](https://drawsql.app/app-academy-12/diagrams/instavibes#)
