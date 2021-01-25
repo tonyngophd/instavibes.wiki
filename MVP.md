@@ -11,8 +11,7 @@ Smooth, bug-free navigation
 
 ## 3. Post images or videos
 
-User will be able to like posts and unlike as they please
-a video cannot be liked multiple times by the same user
+A user can post images and videos
 
 ## 4. Likes
 
