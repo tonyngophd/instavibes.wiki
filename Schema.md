@@ -1,1 +1,1 @@
-![](https://drawsql.app/app-academy-12/diagrams/instavibes/embed)
+![Database Schema](https://github.com/suasllc/instavibes/blob/master/resources/drawSQL-export-2021-01-25_14_08.png)
