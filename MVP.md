@@ -2,6 +2,7 @@
 ### DraftJS
 # Likes
 # Commenting
-# Input tags ( USER ) & # hashtags via search
+# Input tags
 # User Profile ( with user photos ) 
 # Follow / unfollow
+# Hashtag search
