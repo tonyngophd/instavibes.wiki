@@ -32,4 +32,4 @@ They will be allowed to see the content of the people they are following
 
 The user will be able to see their own profile along with their posts
 
-## 9. production-readme
+## 8. production-readme
