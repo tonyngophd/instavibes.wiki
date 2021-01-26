@@ -12,11 +12,9 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 
 # Built with
 
-[Javascript](https://www.javascript.com/)
-
-[Python](https://www.python.org/)
-
-[React](https://reactjs.org/)
+* [Javascript](https://www.javascript.com/)
+* [Python](https://www.python.org/)
+*[React](https://reactjs.org/)
 
 [Redux](https://redux.js.org/)
 
