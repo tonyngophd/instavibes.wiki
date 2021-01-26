@@ -18,6 +18,10 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 
 [React](https://reactjs.org/)
 
+[Redux](https://redux.js.org/)
+
+
+
 
 
 [Database Schema](https://drawsql.app/app-academy-12/diagrams/instavibes-mvp#)
