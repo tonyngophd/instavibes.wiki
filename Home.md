@@ -1,5 +1,20 @@
-# Welcome to the InstaVibes
+                                                              Instavibes
 
+
+
+# About The Project
+
+ **Instavibes** is a social networking application modeled and inspired by _Instagram_. Instavibes incorporates much of the same image-sharing and social network features of instagram while improving much upon it's browser ease of use, and simultaneously expanding on pre-existing Instagram functionality. 
+
+Image hosting for this application utilizes _Amazon Web Services S3 cloud storage_. The backend of Instavibes uses Flask/SQLAlchemy 
+with PostgresSQL, allowing for database queries to run efficiently utilizing RESTful API routes. The frontend incorporates React.js with a Redux framework. This enables Instavibes to a have a state management library to optimize both logging changes to data, and persisting data throughout navigation.
+
+
+# Built with
+
+[Javascript](https://www.javascript.com/)
+[Python](https://www.python.org/)
+[React](https://reactjs.org/)
 
 
 
