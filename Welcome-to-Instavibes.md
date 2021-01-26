@@ -18,6 +18,13 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 * [Redux](https://redux.js.org/)
 
 
+# Getting Started
+
+1. Make sure to git clone the repository down to your local IDE
+
+`git clone https://github.com/your_username_/Project-Name.git`
+
+
 
 
 
