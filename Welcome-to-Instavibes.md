@@ -16,6 +16,7 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 * [Python](https://www.python.org/)
 * [React](https://reactjs.org/)
 * [Redux](https://redux.js.org/)
+* [SQLAlchemy](https://www.sqlalchemy.org/)
 
 
 # Getting Started
