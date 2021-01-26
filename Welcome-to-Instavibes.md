@@ -9,6 +9,7 @@
 Image hosting for this application utilizes _Amazon Web Services S3 cloud storage_. The backend of Instavibes uses Flask/SQLAlchemy 
 with PostgresSQL, allowing for database queries to run efficiently utilizing RESTful API routes. The frontend incorporates React.js with a Redux framework. This enables Instavibes to a have a state management library to optimize both logging changes to data, and persisting data throughout navigation.
 
+***
 
 # Built with
 
@@ -18,19 +19,20 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 * [Redux](https://redux.js.org/)
 * [SQLAlchemy](https://www.sqlalchemy.org/)
 
+***
 
 # Getting Started
 
 1. Get a free API key at https://aws.amazon.com/s3/
 
 2. Make sure to git clone the repository down to your local IDE
-  `git clone https://github.com/suasllc/instavibes.git`
-
+  > `git clone https://github.com/suasllc/instavibes.git`
+   
 3. Install Python packages & dependencies 
-  `pipenv install`
+  > `pipenv install`
 
 4. install NPM packages
-  `npm install `
+  > `npm install `
 
 
 
