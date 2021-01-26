@@ -39,13 +39,13 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 We implemented a custom modal component to dynamically navigate and render new Posts/Images throughout the website. 
 
     const NewPostModal = ({ open, children, onClose }) => {
-  if (!open) return null;
-  return ReactDOM.createPortal(
+    if (!open) return null;
+    return ReactDOM.createPortal(
     <>
       <div className="new-post-overlay" onClick={onClose}></div>
       <div className="new-post-modal">{children}</div>
     </>,
     document.getElementById("new-post-portal")
-  );
-};
+     );
+    };
 
