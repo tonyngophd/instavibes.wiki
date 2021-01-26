@@ -20,9 +20,11 @@ with PostgresSQL, allowing for database queries to run efficiently utilizing RES
 
 # Getting Started
 
-1. Make sure to git clone the repository down to your local IDE
+1. Get a free API key at https://aws.amazon.com/s3/
 
-`git clone https://github.com/your_username_/Project-Name.git`
+2. Make sure to git clone the repository down to your local IDE
+
+`git clone https://github.com/suasllc/instavibes.git`
 
 
 
