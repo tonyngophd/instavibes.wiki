@@ -54,7 +54,7 @@ We implemented a custom modal component to dynamically navigate and render new P
 We leveraged an InfiniteScroll feature on our explore page as well as our home page. We wanted to expand on the traditional limitations of web apps and give instavibes a similar encapsulating feeling for the UI. 
 
 
- <InfiniteScroll
+    <InfiniteScroll
           className="hashtag-feed"
           dataLength={Object.values(feed).length}
           next={() => setPage(page + 1)}
