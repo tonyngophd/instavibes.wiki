@@ -52,3 +52,30 @@ We implemented a custom modal component to dynamically navigate and render new P
 # Infinite Scroll
 
 We leveraged an InfiniteScroll feature on our explore page as well as our home page. We wanted to expand on the traditional limitations of web apps and give instavibes a similar encapsulating feeling for the UI. 
+
+
+` <InfiniteScroll
+          className="hashtag-feed"
+          dataLength={Object.values(feed).length}
+          next={() => setPage(page + 1)}
+          hasMore={true}
+          loader={
+            <Loader
+              className="three-dots profile-style"
+              type="ThreeDots"
+              color="rgb(58,66,105)"
+              height={100}
+              width={100}
+              timeout={1000}
+            />
+          }
+        >
+          {Object.values(feed)
+            .sort((a, b) =>
+              new Date(a.createdAt) < new Date(b.createdAt) ? 1 : -1
+            )
+            .map((post) => (
+              <ProfilePost post={post} key={nanoid()} />
+            ))}
+        </InfiniteScroll>
+      )}`
