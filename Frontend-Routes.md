@@ -16,6 +16,9 @@
 `/users/:userId`
 * `User` contains: Sets user and returns User Id, username, email.
 
+`/explore` 
+* `ExplorePage` contains: a feed of continuously updated posts rendered in an _InfiniteScroll_
+
 
 ProfileComponent
 UserPhotoIndex
