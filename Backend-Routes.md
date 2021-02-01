@@ -1,18 +1,22 @@
 # API Endpoints
 ## users
-**_GET /api/users_** - returns the user information
-**_POST /api/users_ ** - sign up
+> **_GET /api/users_** - returns the user information
+> **_POST /api/users_ ** - sign up
 
 # Session
+***
+
 Log in
 Log out 
 
 # posts
-GET /api/posts - returns relevant posts (filtered by data/params)
-GET /api/posts/:id - returns posts
-POST /api/posts - creates a posts
-PATCH /api/posts/:id - edit a post
-DELETE /api/posts/:id - remove a post
+
+***
+> GET /api/posts - returns relevant posts (filtered by data/params)
+> GET /api/posts/:id - returns posts
+> POST /api/posts - creates a posts
+> PATCH /api/posts/:id - edit a post
+> DELETE /api/posts/:id - remove a post
 
 
 GET / StaticPagesController#root
@@ -40,9 +44,10 @@ DELETE /api/posts/:post_id/comments - delete a comment on a post
 /-----BONUS-------/
 
 stories
-GET /api/stories - returns relevant stories (filtered by data/params)
-GET /api/stories/:id - returns story
-POST /api/stories - creates a story
-DELETE /api/stories/:id - remove a story
+
+> GET /api/stories - returns relevant stories (filtered by data/params)
+> GET /api/stories/:id - returns story
+> POST /api/stories - creates a story
+> DELETE /api/stories/:id - remove a story
 Note: Just like in actual Instagram, you cannot edit(PATCH) a story once it is posted
 
