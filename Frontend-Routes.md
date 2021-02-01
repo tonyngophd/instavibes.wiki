@@ -20,6 +20,5 @@
 * `ExplorePage` contains: a feed of continuously updated posts rendered in an _InfiniteScroll_
 
 
-ProfileComponent
-UserPhotoIndex
-UserPhotoIndexItem
+`/p/:id` 
+* `SinglePostPage` contains: Renders the updated page post with the newly added post
