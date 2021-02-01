@@ -12,25 +12,30 @@ Log out
 # posts
 
 ***
-*  GET /api/posts - returns relevant posts (filtered by data/params)
-*  GET /api/posts/:id - returns posts
-*  POST /api/posts - creates a posts
-*  PATCH /api/posts/:id - edit a post
-*  DELETE /api/posts/:id - remove a post
+* ** GET /api/posts** - returns relevant posts (filtered by data/params)
+* ** GET /api/posts/:id** - returns posts
+*  **POST /api/posts** - creates a posts
+*  **PATCH /api/posts/:id** - edit a post
+*  **DELETE /api/posts/:id** - remove a post
 
 
 
 
-Users
+# Users
 
 ***
 
 
-* GET /api/users/:id - returns the user information
-* POST /api/users - sign up
-* session
-* POST /api/session - log in
-* DELETE /api/session - log out
+* **GET /api/users/:id** - returns the user information
+* **POST /api/users** - sign up
+
+
+# * session
+
+***
+
+* **POST /api/session** - log in
+* **DELETE /api/session **- log out
 
 
 # Posts
@@ -48,7 +53,7 @@ Likes
 * POST /api/likes - like a photo or a comment
 * DELETE /api/likes - unlike a photo or a comment
 
-Comments
+# Comments
 
 ***
 
