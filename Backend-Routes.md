@@ -36,14 +36,20 @@ DELETE /api/posts/:id - remove a post
 likes
 POST /api/likes - like a photo or a comment
 DELETE /api/likes - unlike a photo or a comment
-comments
+
+Comments
+
+***
+
 GET /api/posts/:post_id/comments - return all the comments on a post
 POST /api/posts/:post_id/comments - comment on a post
 UPDATE /api/posts/:post_id/comments/:id - edit a comment on a post
 DELETE /api/posts/:post_id/comments - delete a comment on a post
 /-----BONUS-------/
 
-stories
+# Stories
+
+***
 
 > GET /api/stories - returns relevant stories (filtered by data/params)
 > GET /api/stories/:id - returns story
