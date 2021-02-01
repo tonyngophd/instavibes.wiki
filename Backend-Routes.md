@@ -39,6 +39,9 @@ Log out
 
 
 # Posts
+
+***
+
  
 * GET /api/posts - returns relevant posts (filtered by data/params)
 * GET /api/posts/:id - returns posts
@@ -46,7 +49,7 @@ Log out
 * PATCH /api/posts/:id - edit a post
 * DELETE /api/posts/:id - remove a post
 
-Likes
+# Likes
 
 ***
 
