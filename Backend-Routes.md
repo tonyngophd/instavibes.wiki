@@ -19,21 +19,32 @@ Log out
 > DELETE /api/posts/:id - remove a post
 
 
-GET / StaticPagesController#root
-API Endpoints
-users
+
+
+Users
+
+***
+
+
 GET /api/users/:id - returns the user information
 POST /api/users - sign up
 session
 POST /api/session - log in
 DELETE /api/session - log out
-posts
+
+
+# Posts
+ 
 GET /api/posts - returns relevant posts (filtered by data/params)
 GET /api/posts/:id - returns posts
 POST /api/posts - creates a posts
 PATCH /api/posts/:id - edit a post
 DELETE /api/posts/:id - remove a post
-likes
+
+Likes
+
+***
+
 POST /api/likes - like a photo or a comment
 DELETE /api/likes - unlike a photo or a comment
 
