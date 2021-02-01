@@ -1,6 +1,5 @@
 # API Endpoints
-
 ## users
-GET /api/users - returns the user information
-POST /api/users - sign up
+_GET /api/users_ - returns the user information
+_POST /api/users_ - sign up
 
