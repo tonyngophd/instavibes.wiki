@@ -1,6 +1,5 @@
-# Flask React Project
-
-This is the backend for the Flask React project.
+# Instavibes
+How to install and get started
 
 ## Getting started
 
